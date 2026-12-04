@@ -1,0 +1,20 @@
+{
+  "name": "janaf",
+  "package": "janaf",
+  "version": "1.0.0",
+  "title": "مكتبة janaf — مكتبة janaf للغة APL للغة APL",
+  "description": "مكتبة janaf للغة APL. كلمات عربية للغة APL تلف حزمة janaf.",
+  "entry": "janaf_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "janaf"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "janaf"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-janaf"
+}
